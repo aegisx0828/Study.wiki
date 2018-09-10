@@ -18,10 +18,10 @@
 
 ## 2. Docker 란
 * Docker는 컨테이너 기반의 오픈소스 가상화 플랫폼  
->* 참고 링크  
->	* [Docker 란](https://subicura.com/2017/01/19/docker-guide-for-beginners-1.html)  
-1. Container 란  
-	* 격리된 공간에서 프로세스가 동작하는 기술
-2. Image 란  
-	* 컨테이너 실행에 필요한 파일과 설정값등을 포함하고 있는것  
-	* 
+	- [Docker 참고 URL](https://subicura.com/2017/01/19/docker-guide-for-beginners-1.html)  
+
+### 1. Container 란
+> - 격리된 공간에서 프로세스가 동작하는 기술
+
+### 2. Image 란
+> - 컨테이너 실행에 필요한 파일과 설정값등을 포함하고 있는것
